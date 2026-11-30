@@ -2,10 +2,10 @@
 
 Contributors: Bastian Kreiter, Kemal Sulic, Murilo Carvalho
 
-Stable tag: 5.5.3
-Tested up to: 7.0
-Requires at least: 5.0
-Requires PHP: 7.4
+Stable tag: 6.0.0
+Tested up to: 7.1
+Requires at least: 7.0
+Requires PHP: 8.1
 License: MIT License
 License URI: https://github.com/bootscore/bs-preloader/blob/main/LICENSE
 
@@ -26,7 +26,7 @@ Plugin adds a preloader to Bootscore theme, Copyright 2021 - 2024 The Bootscore 
 
 == Usage ==
 
-Read documentation https://bootscore.me/documentation/bs-preloader/
+Read documentation https://bootscore.me/documentation/plugins/bs-preloader/
 
 Override plugin template by creating a folder your-theme/bs-preloader-main and paste a copy of preloader.php in plugin folder templates.
 
